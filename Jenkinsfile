@@ -32,7 +32,7 @@ pipeline {
             steps {
                 echo 'Starting SonarQube analysis'
                 withSonarQubeEnv('SonarQube') {
-                    sh 'mvn sonar:sonar -Dsonar.host.url=http://docker.internal'
+                    sh 'mvn sonar:sonar -Dsonar.host.url=http://sonarqube:9000'
                 }
             }
         }
