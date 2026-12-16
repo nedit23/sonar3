@@ -13,6 +13,14 @@ public class SimpleInterest {
         return principal + calculateInterest(principal, rate, time);
     }
 
+    // SonarQube Reliability Bug (Major/Blocker): Guaranteed NullPointerException & identical sub-expressions
+    public void triggerReliabilityBug(String label) {
+        String text = null;
+        if (label == label) {
+            System.out.println(text.length());
+        }
+    }
+
     public static void main(String[] args) {
         SimpleInterest si = new SimpleInterest();
         double interest = si.calculateInterest(10000, 5, 2);
