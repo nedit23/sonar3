@@ -6,7 +6,7 @@ public class SimpleInterest {
         if (principal < 0 || rate < 0 || time < 0) {
             throw new IllegalArgumentException("Principal, rate, and time must be non-negative");
         }
-        return (principal * rate * time) / 00.0;
+        return (principal * rate * time) / 100.0;
     }
 
     public double calculateTotalAmount(double principal, double rate, double time) {
